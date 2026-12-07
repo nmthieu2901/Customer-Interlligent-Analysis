@@ -1,0 +1,3 @@
+﻿source_row_id,InvoiceNo,StockCode,Quantity,InvoiceDate,UnitPrice,line_amount,record_type
+540423,581483,23843,80995,2011-12-09 09:15:00,2.08,168469.6,positive_purchase
+540424,C581484,23843,-80995,2011-12-09 09:27:00,2.08,-168469.6,cancellation_candidate
