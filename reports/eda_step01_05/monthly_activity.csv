@@ -1,0 +1,14 @@
+﻿month,purchase_value_gbp,orders,aov_gbp,window_partial,coverage_note,purchase_value_mom_pct,orders_mom_pct
+2010-12,805416.14,1553,518.6195363811977,False,No calendar-month truncation at window boundary; completeness unverified,,
+2011-01,689699.7100000001,1083,636.841837488458,False,No calendar-month truncation at window boundary; completeness unverified,-14.367284718183072,-30.264005151320028
+2011-02,521308.1100000001,1094,476.5156398537478,False,No calendar-month truncation at window boundary; completeness unverified,-24.415205278250728,1.0156971375807844
+2011-03,707759.12,1444,490.1378947368421,False,No calendar-month truncation at window boundary; completeness unverified,35.76599067296302,31.992687385740393
+2011-04,526814.9910000002,1237,425.881156831043,False,No calendar-month truncation at window boundary; completeness unverified,-25.565778509501914,-14.335180055401665
+2011-05,764060.38,1671,457.2473847995212,False,No calendar-month truncation at window boundary; completeness unverified,45.033910016429246,35.08488278092159
+2011-06,755619.13,1529,494.19171353826033,False,No calendar-month truncation at window boundary; completeness unverified,-1.10478834146589,-8.497905445840814
+2011-07,706968.3209999999,1457,485.2219087165408,False,No calendar-month truncation at window boundary; completeness unverified,-6.438535906310383,-4.708960104643555
+2011-08,743467.28,1355,548.6843394833949,False,No calendar-month truncation at window boundary; completeness unverified,5.162743211516574,-7.000686341798213
+2011-09,1050320.0010000002,1830,573.945355737705,False,No calendar-month truncation at window boundary; completeness unverified,41.27319779291432,35.05535055350553
+2011-10,1130012.0100000002,2022,558.8585608308607,False,No calendar-month truncation at window boundary; completeness unverified,7.5874027843063185,10.491803278688527
+2011-11,1500524.36,2759,543.8652990213845,False,No calendar-month truncation at window boundary; completeness unverified,32.788355054739625,36.44906033630069
+2011-12,637337.23,818,779.1408679706601,True,Observation ends 2011-12-09; partial month,,

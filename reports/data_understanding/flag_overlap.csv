@@ -1,0 +1,13 @@
+﻿,cancellation_prefix,quantity_nonpositive,unitprice_nonpositive,customer_id_missing,description_missing,duplicate_extra,invoice_missing,date_missing_or_unparseable,quantity_missing_or_unparseable,unitprice_missing_or_unparseable,quantity_nonfinite,unitprice_nonfinite
+cancellation_prefix,9288,9288,0,383,0,37,0,0,0,0,0,0
+quantity_nonpositive,9288,10624,1336,1719,862,37,0,0,0,0,0,0
+unitprice_nonpositive,0,1336,2517,2477,1454,5,0,0,0,0,0,0
+customer_id_missing,383,1719,2477,135080,1454,43,0,0,0,0,0,0
+description_missing,0,862,1454,1454,1454,0,0,0,0,0,0,0
+duplicate_extra,37,37,5,43,0,5268,0,0,0,0,0,0
+invoice_missing,0,0,0,0,0,0,0,0,0,0,0,0
+date_missing_or_unparseable,0,0,0,0,0,0,0,0,0,0,0,0
+quantity_missing_or_unparseable,0,0,0,0,0,0,0,0,0,0,0,0
+unitprice_missing_or_unparseable,0,0,0,0,0,0,0,0,0,0,0,0
+quantity_nonfinite,0,0,0,0,0,0,0,0,0,0,0,0
+unitprice_nonfinite,0,0,0,0,0,0,0,0,0,0,0,0

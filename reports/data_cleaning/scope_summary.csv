@@ -1,0 +1,4 @@
+﻿,rows,invoices,known_customers,purchase_value_gbp,known_customer_value_gbp
+store_sales,524544.0,19852.0,4334.0,10539306.783,8833623.963
+known_customer_sales,392401.0,18457.0,4334.0,8833623.963,8833623.963
+anonymous_sales,132143.0,1395.0,0.0,1705682.8199999998,0.0

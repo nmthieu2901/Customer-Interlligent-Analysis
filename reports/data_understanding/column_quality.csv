@@ -1,0 +1,9 @@
+﻿,dtype,missing_count,missing_pct,blank_string_count
+InvoiceNo,object,0,0.0,0
+StockCode,object,0,0.0,0
+Description,object,1454,0.2683107311375157,0
+Quantity,int64,0,0.0,0
+InvoiceDate,datetime64[us],0,0.0,0
+UnitPrice,float64,0,0.0,0
+CustomerID,float64,135080,24.926694334288598,0
+Country,str,0,0.0,0

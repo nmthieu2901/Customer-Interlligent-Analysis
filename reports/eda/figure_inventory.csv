@@ -1,0 +1,9 @@
+﻿part,file,description
+4,eda_01_monthly_activity.png,"Monthly purchase value, invoice count and AOV"
+5,eda_02_weekday_and_hour.png,Weekday and hour counts
+5,eda_03_weekday_hour_heatmap.png,Weekday-hour invoice heatmap
+6,eda_04_top_products_units.png,Top merchandise SKUs by units
+6,eda_05_top_products_value.png,Top merchandise SKUs by purchase value
+7,eda_06_geography.png,Country value and UK share
+8,eda_07_repeat_purchase.png,Customer invoice frequency and repeat purchases
+9,eda_08_customer_value_concentration.png,Known-customer value concentration

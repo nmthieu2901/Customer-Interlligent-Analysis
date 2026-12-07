@@ -1,0 +1,5 @@
+﻿metric,value,unit,population
+Giá trị mua hợp lệ,10539306.783,GBP,Store sales; gồm shipping/voucher
+Số đơn mua hợp lệ,19852.0,orders,Store orders; gồm đơn không có ID
+Khách xác định được,4334.0,customers,Chỉ tập có CustomerID
+Giá trị đơn trung bình — AOV,530.8939544126537,GBP/order,Cùng phạm vi store sales/orders

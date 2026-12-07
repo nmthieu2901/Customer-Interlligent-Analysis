@@ -1,0 +1,9 @@
+﻿,count
+invoices_multiple_nonnull_customers,0
+invoices_multiple_countries,0
+invoices_multiple_timestamps,43
+invoices_mixing_missing_and_present_customer,0
+stockcodes_multiple_descriptions,650
+customers_multiple_countries,8
+nonnull_customer_ids_unparseable_as_number,0
+numeric_customer_ids_with_fraction,0

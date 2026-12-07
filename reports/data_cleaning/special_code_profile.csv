@@ -1,0 +1,17 @@
+﻿StockCode,rows,min_price,max_price,descriptions
+AMAZONFEE,34,1.0,17836.46,AMAZON FEE
+B,3,-11062.06,11062.06,Adjust bad debt
+BANK CHARGES,37,0.001,1050.15,Bank Charges
+C2,144,0.0,150.0,CARRIAGE
+CRUK,16,1.6,1100.44,CRUK Commission
+D,77,0.01,1867.86,Discount
+DOT,710,0.0,4505.17,DOTCOM POSTAGE
+M,571,0.0,38970.0,Manual
+POST,1256,0.0,8142.75,POSTAGE
+S,63,2.8,570.0,SAMPLES
+gift_0001_10,9,0.0,8.33,Dotcomgiftshop Gift Voucher £10.00
+gift_0001_20,10,0.0,17.02,Dotcomgiftshop Gift Voucher £20.00 | to push order througha s stock was 
+gift_0001_30,8,0.0,25.53,Dotcomgiftshop Gift Voucher £30.00
+gift_0001_40,3,33.33,34.04,Dotcomgiftshop Gift Voucher £40.00
+gift_0001_50,4,41.67,42.55,Dotcomgiftshop Gift Voucher £50.00
+m,1,2.55,2.55,Manual

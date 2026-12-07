@@ -1,0 +1,3 @@
+﻿nominal_top_pct,customers_selected,actual_known_customers_pct,purchase_value_gbp,pct_known_customer_value,cutoff_value_gbp,customers_tied_at_cutoff,tied_customers_selected
+10.0,434,10.013844023996308,5423016.039999999,61.39061457352641,3627.77,1,1
+20.0,867,20.004614674665437,6590422.111,74.60609754959296,2050.08,1,1

@@ -1,0 +1,9 @@
+﻿,cancellation,invalid_core_fields,quantity_nonpositive,unitprice_nonpositive,adjustment_or_sample,exact_duplicate_extra,customer_missing,description_missing
+cancellation,9288,0,9288,0,455,37,383,0
+invalid_core_fields,0,0,0,0,0,0,0,0
+quantity_nonpositive,9288,0,10624,1336,455,37,1719,862
+unitprice_nonpositive,0,0,1336,2517,8,5,2477,1454
+adjustment_or_sample,455,0,455,8,802,6,232,0
+exact_duplicate_extra,37,0,37,5,6,5268,43,0
+customer_missing,383,0,1719,2477,232,43,135080,1454
+description_missing,0,0,862,1454,0,0,1454,1454
