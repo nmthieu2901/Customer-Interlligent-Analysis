@@ -1,0 +1,6 @@
+﻿baseline_group,customers,median_recency_days,median_frequency_orders,median_monetary_gbp,purchase_value_gbp,pct_customers,pct_known_customer_value
+Intermediate profile,1831,43.0,2.0,684.34,2405361.682,42.24734656206737,27.22961371318224
+"Less recent, high purchase value",169,144.0,3.0,1710.39,535627.151,3.8994000922934933,6.063504098017942
+"Less recent, other",1279,215.0,1.0,311.92,490367.54,29.510844485463778,5.551148000570602
+"Recent, high frequency",889,9.0,7.0,2516.21,5350702.93,20.512228887863408,60.57200252593547
+"Recent, one invoice",166,16.0,1.0,226.375,51564.66,3.830179972311952,0.5837316622937622

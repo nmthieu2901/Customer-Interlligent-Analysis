@@ -1,0 +1,5 @@
+﻿,variant,rows,features,norm_median,norm_p99,norm_max,status
+0,selected_log_fm_standard,4334,3,1.3386054569069268,4.048728478244788,7.2124783972608,Selected preprocessing
+1,comparison_raw_standard,4334,3,0.8207977179140304,4.368656351754418,32.31026738983632,Comparison only
+2,comparison_log_rfm_standard,4334,3,1.4363217727063464,4.305743942289717,7.459627600712166,Comparison only
+3,comparison_log_fm_robust,4334,3,0.9665439842452395,2.9585398700056436,4.986609903985847,Comparison only

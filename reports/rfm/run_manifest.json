@@ -1,0 +1,52 @@
+{
+  "snapshot_date": "2011-12-10",
+  "recency": "calendar days since last valid invoice",
+  "frequency": "distinct valid invoices in observed window",
+  "monetary": "gross valid purchases GBP including shipping/vouchers",
+  "customers": 4334,
+  "total_invoices": 18457,
+  "total_monetary_gbp": 8833623.963,
+  "input_sha256": {
+    "data\\processed\\customer_sales_lines.csv": "6ac23e1ebe52f387aee668b8c45e45a46c291f94eddaf2b8d4ab184ef916ac7c",
+    "data\\processed\\cancellations.csv": "2b22b23576bf42508b4946d3985b8ff6761abfa7a6484943f58ecb36463662fd",
+    "reports\\data_cleaning\\scope_summary.csv": "67d961c0ba17e7c6f2fc5b868d95b07296358de0c1e4c71beb040b950f2e3f83",
+    "reports\\data_cleaning\\cleaning_manifest.json": "375081e19426102dd89770aecf59c3d66f9231b6a5ae07b80b1765ea4e2dcce0"
+  },
+  "source_code_sha256": "a981a2ddfcae8938d119ef2900aeb8f9bb82e124ac1a1415c108cd7c4693a53b",
+  "approved": [
+    "snapshot",
+    "RFM definitions",
+    "identified customer population",
+    "gross value convention",
+    "3-level baseline",
+    "tie-preserving scoring",
+    "descriptive group rules",
+    "log F/M plus StandardScaler as primary",
+    "RobustScaler comparison",
+    "retain outliers with flags"
+  ],
+  "pending": [],
+  "selected_scoring_levels": 3,
+  "score_method": "empirical percentile midrank; ties preserved",
+  "group_rules": "src/rfm.py score_rfm priority rules",
+  "outlier_policy": "retain all; flags and diagnostic sensitivity only",
+  "feature_input_order": [
+    "recency_days",
+    "frequency_orders",
+    "monetary_gbp"
+  ],
+  "feature_output_order": [
+    "recency_z",
+    "log1p_frequency_z",
+    "log1p_monetary_z"
+  ],
+  "selected_preprocessing": "log1p F/M, retain R, StandardScaler",
+  "recency_log_policy": "raw R in primary, log R in comparison; revisit with clustering diagnostics",
+  "pipeline_sha256": "674878461f2719961fbf2d30747efcdcac1852b4d2f27a44ccae127a809b14ec",
+  "baseline_levels": 3,
+  "final_baseline_selected": true,
+  "clustering_started": false,
+  "checks_passed": true,
+  "python": "3.14.5",
+  "pandas": "3.1.2"
+}
