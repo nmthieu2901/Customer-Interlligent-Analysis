@@ -1,0 +1,4 @@
+﻿,check,rfm_value,source_value,matches
+0,Unique customers,4334.0,4334.0,True
+1,Total F / distinct invoices,18457.0,18457.0,True
+2,Total M / input purchase value GBP,8833623.963,8833623.963,True

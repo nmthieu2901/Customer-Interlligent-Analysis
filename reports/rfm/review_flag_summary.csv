@@ -1,0 +1,4 @@
+﻿,flag,customers,pct_customers,gross_value_gbp,pct_known_customer_value
+0,has_any_cancellation,1553,35.83294877711121,6552527.572,74.17711688255618
+1,monetary_above_p99,44,1.015228426395939,2841031.37,32.161561120325906
+2,known_product_cancellation_candidate,1,0.023073373327180433,168472.5,1.9071731002548225
