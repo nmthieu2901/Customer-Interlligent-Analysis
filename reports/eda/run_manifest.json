@@ -11,10 +11,18 @@
     9,
     10
   ],
-  "presentation": "complete notebook with insight worksheets",
-  "insights_status": "blank template; reserved for user",
+  "presentation": "complete notebook with five completed insights",
+  "insights_status": "5 evidence-backed insights completed",
   "minimum_insights_target": 5,
+  "completed_insight_ids": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+  ],
   "input_sha256": {
+    "data\\processed\\cancellations.csv": "2b22b23576bf42508b4946d3985b8ff6761abfa7a6484943f58ecb36463662fd",
     "data\\processed\\sales_lines_clean.csv": "d2dab3ae72b2d6b92b426e7299576d58d7c4176515c9983080e05f15ce108ed5",
     "data\\processed\\customer_sales_lines.csv": "6ac23e1ebe52f387aee668b8c45e45a46c291f94eddaf2b8d4ab184ef916ac7c",
     "data\\processed\\orders.csv": "5e285868c7ed2576a7047c280299073452a16dec83d15d724e3a0704b7b4e9ed",
