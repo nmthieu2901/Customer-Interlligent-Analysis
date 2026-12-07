@@ -1,0 +1,9 @@
+﻿column,meaning,semantic_type,note,observed_dtype,non_null_unique,python_types
+InvoiceNo,Mã hóa đơn,identifier,Một hóa đơn có nhiều dòng; tiền tố C là cancellation,object,25900,"int, str"
+StockCode,Mã mặt hàng,identifier,Kiểm tra mã dịch vụ/điều chỉnh; chưa loại,object,4070,"int, str"
+Description,Mô tả mặt hàng,text,Có thể thiếu hoặc nhiều mô tả cho cùng mã,object,4223,"int, str"
+Quantity,Số lượng trên dòng hàng,numeric,"Âm/zero cần điều tra, không tự động sửa",int64,722,int
+InvoiceDate,Thời điểm ghi nhận hóa đơn,datetime,Không suy diễn múi giờ nếu nguồn không ghi,datetime64[us],23260,Timestamp
+UnitPrice,Đơn giá (GBP),numeric,Âm/zero và extreme values cần kiểm tra,float64,1630,float
+CustomerID,Mã khách hàng,identifier,Thiếu ID chỉ loại khỏi customer-level analysis,float64,4372,float
+Country,Quốc gia theo trường nguồn,categorical,Không suy luận nhân khẩu học,str,38,str

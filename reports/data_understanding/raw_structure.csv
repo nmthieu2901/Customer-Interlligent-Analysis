@@ -1,0 +1,7 @@
+﻿,count
+invoice_lines_raw,541909
+invoice_ids_raw_non_null,25900
+customer_ids_raw_non_null,4372
+stock_codes_raw_non_null,4070
+countries_raw_non_null,38
+invoice_ids_with_multiple_lines,20059

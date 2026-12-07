@@ -1,0 +1,13 @@
+﻿,raw_rows_flagged,pct_raw_rows
+cancellation_prefix,9288,1.7139409015166756
+quantity_nonpositive,10624,1.9604767590130447
+unitprice_nonpositive,2517,0.46446912673530055
+customer_id_missing,135080,24.926694334288598
+description_missing,1454,0.2683107311375157
+duplicate_extra,5268,0.9721189350979592
+invoice_missing,0,0.0
+date_missing_or_unparseable,0,0.0
+quantity_missing_or_unparseable,0,0.0
+unitprice_missing_or_unparseable,0,0.0
+quantity_nonfinite,0,0.0
+unitprice_nonfinite,0,0.0

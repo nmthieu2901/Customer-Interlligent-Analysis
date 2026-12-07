@@ -1,0 +1,4 @@
+﻿,rows,invoices,known_customers,purchase_value_gbp,known_customer_value_gbp
+positive_candidates_including_adjustments_and_duplicates,530104.0,19960.0,4338.0,10666684.544,8911407.904
+after_adjustment_exclusion_before_dedup,529765.0,19852.0,4334.0,10563520.523,8857462.973
+final_sales_after_dedup,524544.0,19852.0,4334.0,10539306.783,8833623.963

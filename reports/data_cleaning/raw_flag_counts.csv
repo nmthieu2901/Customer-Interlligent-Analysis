@@ -1,0 +1,9 @@
+﻿,raw_rows_flagged,pct_raw_rows
+cancellation,9288,1.7139409015166756
+invalid_core_fields,0,0.0
+quantity_nonpositive,10624,1.9604767590130447
+unitprice_nonpositive,2517,0.46446912673530055
+adjustment_or_sample,802,0.14799532762880852
+exact_duplicate_extra,5268,0.9721189350979592
+customer_missing,135080,24.926694334288598
+description_missing,1454,0.2683107311375157

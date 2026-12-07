@@ -1,0 +1,13 @@
+{
+  "source_file": "Online Retail.xlsx",
+  "source_sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+  "raw_rows": 541909,
+  "sales_rows": 524544,
+  "excluded_rows": 17365,
+  "customer_sales_rows": 392401,
+  "orders": 19852,
+  "pipeline_sha256": "408ca2b39987a3164a4a099e4ef0f7c49013c8e2375821d2ffacda11ec4b7af9",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.5.5",
+  "checks_passed": true
+}

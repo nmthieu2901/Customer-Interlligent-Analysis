@@ -1,0 +1,7 @@
+﻿rule,count_before,removed_rows,count_after,removed_invoice_ids,removed_known_customer_ids,removed_raw_line_value_gbp
+cancellation,541909,9288,532621,3836,1589,-896812.49
+invalid_core_fields,532621,0,532621,0,0,0.0
+quantity_nonpositive,532621,1336,531285,1336,0,0.0
+unitprice_nonpositive,531285,1181,530104,821,31,-22124.12
+adjustment_or_sample,530104,339,529765,306,203,103164.021
+exact_duplicate_extra,529765,5221,524544,1906,950,24213.74
