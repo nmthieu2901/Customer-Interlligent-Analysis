@@ -1,0 +1,219 @@
+{
+  "completed_parts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "selected_k": 3,
+  "final_model_selected": true,
+  "next_parts": [
+    "campaign parameters and measurement design if requested",
+    "final reporting and business insights"
+  ],
+  "customers": 4334,
+  "config": {
+    "k_values": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "init": "k-means++",
+    "algorithm": "lloyd",
+    "random_state": 42,
+    "n_init": 20,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "silhouette_metric": "euclidean",
+    "silhouette_population": "all 4334 customers",
+    "evaluation_space": [
+      "recency_z",
+      "log1p_frequency_z",
+      "log1p_monetary_z"
+    ],
+    "review_small_cluster_pct": 5.0,
+    "compute_threads": 1
+  },
+  "input_sha256": {
+    "data\\processed\\customer_rfm.csv": "88772328262c3fb97ae502aa6f07bd31f593b4e7a8a94658cd7cf5e01aa6e5a9",
+    "data\\processed\\customer_rfm_features.csv": "a10af65985249a8caa1e139da3443d134dbda046bbd97025fba50b54ccea99a6",
+    "data\\processed\\customer_rfm_baseline.csv": "055f5bbac948228b561e024943e71c649d36e7aa1b9cff8522c464eff422e325",
+    "reports\\rfm\\run_manifest.json": "6d7a0baee47d595f211e39cf92911454c723d5b8e10be0120a32c844c8313d51",
+    "models\\rfm_feature_pipeline.joblib": "674878461f2719961fbf2d30747efcdcac1852b4d2f27a44ccae127a809b14ec",
+    "data\\processed\\customer_rfm_review_flags.csv": "9dc38e2a286a1c66ea9b7f8b3d775dbf47ff914f55f3a941f5dac36966c0c109",
+    "models\\rfm_log_r_comparison_pipeline.joblib": "ed97254b95c61b9fd2f4341f00ac6d32d7a30cefa6e7239ab5fd12333f5568f1",
+    "models\\rfm_robust_comparison_pipeline.joblib": "1621de7d34e128a67ab4fe5575954b7dd768941ab2fc587f77288dbff4920a78"
+  },
+  "model_sha256": {
+    "models\\segmentation\\kmeans_k02.joblib": "064dbb8dad76c5a67eb037e7d7146072c00c0b7fb1fa66ddf9d0434460a5d4de",
+    "models\\segmentation\\kmeans_k03.joblib": "04f38559260b28169da6831fa1b976727badea874b8cc52af19f95788aa59d4a",
+    "models\\segmentation\\kmeans_k04.joblib": "01de335819913dd7981a5a131a1cf41377f3c1d3771f460e6721825c862ab157",
+    "models\\segmentation\\kmeans_k05.joblib": "8b3a87598d040371f70cdbfaa8c1120f458a01563c59d0e994d69669deb5f1b8",
+    "models\\segmentation\\kmeans_k06.joblib": "5eab111716b5f32aeb20288ea8e224e4cc149ae84054d2bfad48f5013fd0e38a",
+    "models\\segmentation\\kmeans_k07.joblib": "3ad23fe5bf1c49e70866679ec9404fa7f71c85df419b8a67dc3147c9b4921b37",
+    "models\\segmentation\\kmeans_k08.joblib": "3ea317ec3e2b59ae0ad724f7b3ea9aebfd49a6d369b8ff515858b1913e810325"
+  },
+  "source_sha256": {
+    "src/clustering.py": "4f52c9b7d9627dd44f50e7ce7d81ec7ae2c37e66427bd53a7b04830d494f2bb1",
+    "src/evaluation.py": "dc250c73ab389d3e016354943e9e25eef4e98cc3c416da38371f6449c3a343ca",
+    "src/rfm.py": "27e7bc4f008370e91892a822513a105b804666cd534a22751347707758eb9c1c"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "python": "3.14.5",
+  "generated_at_utc": "2026-12-08T16:45:36.501357+00:00",
+  "full_population_silhouette": true,
+  "fitted_space_dimensions": 3,
+  "checks_passed": true,
+  "candidate_ks": [
+    2,
+    3,
+    8
+  ],
+  "stability_seeds": [
+    7,
+    21,
+    42,
+    84,
+    123
+  ],
+  "reference_seed": 42,
+  "stability_model_sha256": {
+    "models\\segmentation\\stability\\kmeans_k02_seed007.joblib": "555b82e5032c72bd261db4ff179397cc9220ce81ab0538817735f9d27cb43fc0",
+    "models\\segmentation\\stability\\kmeans_k02_seed021.joblib": "31068a0ff2f9282002843bed5552ef82171a859eab68c9a03a36bf08236dcde9",
+    "models\\segmentation\\stability\\kmeans_k02_seed042.joblib": "064dbb8dad76c5a67eb037e7d7146072c00c0b7fb1fa66ddf9d0434460a5d4de",
+    "models\\segmentation\\stability\\kmeans_k02_seed084.joblib": "bea1deaa025772906f16a539f169d3ed9b8aab4b81b805b2704e07407f5681f1",
+    "models\\segmentation\\stability\\kmeans_k02_seed123.joblib": "b9fc81e61ed7cf31e8b33b08465b2e69c280315d6f2183cfcc8ca094b40cdc0b",
+    "models\\segmentation\\stability\\kmeans_k03_seed007.joblib": "0ec07ade9c395e74150f15541ceb29325ffed3fe65301fb1525447d3aab8a74d",
+    "models\\segmentation\\stability\\kmeans_k03_seed021.joblib": "7d78b05f82ccf516971f73ee46cdc87f0ca6a477dac6859593da5cb6cb363f3f",
+    "models\\segmentation\\stability\\kmeans_k03_seed042.joblib": "04f38559260b28169da6831fa1b976727badea874b8cc52af19f95788aa59d4a",
+    "models\\segmentation\\stability\\kmeans_k03_seed084.joblib": "1450618d92219e13d73c1e3218e2e505afaa5c4e056f062bb92b1c678cb92454",
+    "models\\segmentation\\stability\\kmeans_k03_seed123.joblib": "07e12d427334b63b25ed3f60b3dd30faea448954e8ebbabd6b06c8d7e0e94e63",
+    "models\\segmentation\\stability\\kmeans_k08_seed007.joblib": "8eb4a8f6d91f41c825a01722439e3456abe04caf3ec0064e0f3a9dea41fcf738",
+    "models\\segmentation\\stability\\kmeans_k08_seed021.joblib": "46bc3e049fb7d5d19d4df69d6a07d1cba65eead21ad38c2fe8717ddc71995e1b",
+    "models\\segmentation\\stability\\kmeans_k08_seed042.joblib": "3ea317ec3e2b59ae0ad724f7b3ea9aebfd49a6d369b8ff515858b1913e810325",
+    "models\\segmentation\\stability\\kmeans_k08_seed084.joblib": "590f378c66e335afd392e181f0074eb53657db95444a0918b076088a0938c9c3",
+    "models\\segmentation\\stability\\kmeans_k08_seed123.joblib": "9ffb308da78d7bf34b8b17db952a85352d27a165e36e70d0dc66dc617f39af3d"
+  },
+  "output_table_sha256": {
+    "stability_runs.csv": "d2753589401e05fa87a5d427e71a41e6926f43d3f58f26d1a490dc858e4bca6c",
+    "stability_pairwise_ari.csv": "beaf83b1ae9b090963ab0810c0b4b04fc69218767c5eb560cc949beedad5ec4d",
+    "stability_summary.csv": "47b948b0210828069d5b95df3383ccfdec218da3ce87724050c8d81eb2ef9e94",
+    "stability_label_mappings.csv": "376e88a182bbddd9b07a93c099838faaf4e6754fcfba620829f0fb61e6370e9c",
+    "stability_label_consistency_summary.csv": "d6008f670e89dd5ff17d775ca9a7d930be151fd3fdb50e330e451fa47bb1830c",
+    "candidate_profiles.csv": "d372acbc7182eb8a7b7b558c57f84038ce09d1548f0316643660e6263fd3426c",
+    "candidate_profiles_by_seed.csv": "9359cef11a463258d4c65c8975b0903ce5bd45dfbedbee5f0a52ae9b2be87410",
+    "candidate_profile_stability.csv": "8690cbca3fb7cf42ebf570ce342df56ffaf1884a54f31a583d745bcddc2fa541",
+    "small_cluster_review.csv": "f89be1d99adf6f2fa9827197e9d3697c20fa56d4ec487c0f2b2a81a6656827b3",
+    "sensitivity_scenarios.csv": "fbd597dec80edbdf617434d94fdadefe5d8084fcbc08644725e0f95e5dbe49d7",
+    "sensitivity_results.csv": "4e3a8613db43e85b833a8a0977bb005ab6cef6845e6e095161998bc8f1524dc7",
+    "sensitivity_profiles.csv": "bf963edc9425c5dbbc5b1830b5f633d4a3fe4478fc1787b7d7c7e255521a3385",
+    "sensitivity_profile_changes.csv": "e8da208665f82acec4efb554df137c5b098e760db5e1b8632aaec56a1da2b5f1",
+    "sensitivity_label_mappings.csv": "c1e6abbdeb4df6460a9b6a41e8aa932cb6cc6e79ebc5431f1e17dbaa4e10f229",
+    "pca_variance.csv": "2d5f1edf64a5902714ba4428916449b88e1ea0a86c3ddfd6f5eded5a66145fa9",
+    "pca_components.csv": "f47113df5c72b75d479909b52c30d3da0e8bcebfed2dc8bb79f91f8d2996cd42",
+    "pca_centroids.csv": "79b1fb6bc2f627089bea400d60cd9239053fb5c2ea8e7d2be526ed5ee60722b1",
+    "baseline_rule_totals.csv": "a02b3dc639ee0b791bf633c60445e5fe4b69fd2bd3e9ab431f0012a001f920d8",
+    "baseline_comparison.csv": "9057a64761bfde4159b6e71ca2ecaef8ea3c0004acda7711dc590dac92b69254",
+    "baseline_dominant_group_by_cluster.csv": "7b6e7b573ca114ff5bb601a19df0a6b67f624c83d769e5316ffcd58fdc5ed0ec",
+    "baseline_score_profiles.csv": "c5c1b6e34222ca6684e4a5338331004a455fb429a736d1701d62cd89756441bb",
+    "baseline_k2_counts.csv": "1e2c4a2bd30406142faa8ef0d82f39e54c7445760d30c24e20948b57e64a795c",
+    "baseline_k2_row_pct.csv": "7a4d125dbe54f2656a91946e531e4f283c4b7d8f9ce760c26877e827bbbf74f2",
+    "baseline_k2_column_pct.csv": "21fb45c5cc065610f467b5ea03d2dacd7b92da7c63e4209052e00d74b6974c0d",
+    "baseline_k3_counts.csv": "6c2d639e43056160cbc76de4ded48bd172aaa947ddd7eae944121f125211ee64",
+    "baseline_k3_row_pct.csv": "34beb0beb8869a6da105999436c4de210a135619e8da59372d990f3ba56413f0",
+    "baseline_k3_column_pct.csv": "e03330f22563b24508f1d534423fa24ffc9c004162eba5eb08a457b4645e3b27",
+    "baseline_k8_counts.csv": "ff0b79d0244d88e8175648d0771a8e2bf6310f669024e86b1358a1745e2a5b25",
+    "baseline_k8_row_pct.csv": "9a092db13fbd8d4c5024f219c5849595e0675a21df33b2a589ee2c29e444f33e",
+    "baseline_k8_column_pct.csv": "9b6f124d90f78a8ed9f8867186660528904ab4df547d2377d38fc5b1ac892cf2",
+    "final_cluster_profiles.csv": "4ce7e6e9f78c747ed2a35dc4746bc8a26b24ecf34a3ae259eb4fcc301f089f7c",
+    "k_analysis_roles.csv": "a9f52b9b4e8e926eb584e488403b8e0b880bb09b40b839b5fa68b6792651f83c",
+    "segment_actions.csv": "e10e7956bf04abd7857a8e8a62dd6e9b5f1a387d955fccc86d9640b66df977c6"
+  },
+  "sensitivity_model_sha256": {
+    "models\\segmentation\\sensitivity\\raw_standard_k02.joblib": "cb21bdd089491d13f29ee4697be288b1e68e88c5065e928f11e56fb161951968",
+    "models\\segmentation\\sensitivity\\raw_standard_k03.joblib": "f3e1953a3344d646a536b8a3113c9bd5090bebe0ddfd975e09a796c40ac7a702",
+    "models\\segmentation\\sensitivity\\raw_standard_k08.joblib": "7715cd55c3d26d84bb0e8abb2c9d908478bf0349bd3395ae970ba847b0608c94",
+    "models\\segmentation\\sensitivity\\log_all_standard_k02.joblib": "a4bc0c10ff412094d4eacf3267f40db34f48d56d31af43d6aa16486e55825273",
+    "models\\segmentation\\sensitivity\\log_all_standard_k03.joblib": "06aeb5c2d1fa0bb4d7f0b1b01a6eaa720e21d7f83ade4f848bc5e40022b1618e",
+    "models\\segmentation\\sensitivity\\log_all_standard_k08.joblib": "618c8ff35a1a2d1509c6208459888182743b6de24ccbda1a9e00fd2a8ab2ad43",
+    "models\\segmentation\\sensitivity\\log_fm_robust_k02.joblib": "113cd49ab7d06b102c1e9cd0089c809e93c65c6459662e73a85d29671bb186cb",
+    "models\\segmentation\\sensitivity\\log_fm_robust_k03.joblib": "1f9983d975cdcc4a062f47dda50afd5c9f32bfd4b91d3849758e9e32c5c8fc36",
+    "models\\segmentation\\sensitivity\\log_fm_robust_k08.joblib": "4cf47fd12c0aacd3411f021adfaa405601af7873944e977538dc9f04e98c23e8",
+    "models\\segmentation\\sensitivity\\exclude_p99_fixed_k02.joblib": "0df2b5cb8d14ba0ab07ef423814fcec429615609143a17a9734442fee08b2500",
+    "models\\segmentation\\sensitivity\\exclude_p99_fixed_k03.joblib": "3bc36c7c9429ddda0a1d3b92011b2355101de45534105e965a40a8e3ff34d69c",
+    "models\\segmentation\\sensitivity\\exclude_p99_fixed_k08.joblib": "7967d1b8918c368984a8da5f997ed110deadf686f04a925b94c09660e67f8a0b",
+    "models\\segmentation\\sensitivity\\exclude_p99_refit_k02.joblib": "5df91ec49fdca21bc95d067d2a267cd47a9e096913c019bdeaa4af9ddd95551c",
+    "models\\segmentation\\sensitivity\\exclude_p99_refit_k03.joblib": "4175efbe707eb9d7c1db420115eb6e284bf1159a72ddda3b053e233765620c0e",
+    "models\\segmentation\\sensitivity\\exclude_p99_refit_k08.joblib": "b0f351db9f45cb9b9a6187c0b120e85f9093ed486687a12afaa9ba629b4769b8",
+    "models\\segmentation\\sensitivity\\exclude_known_candidate_fixed_k02.joblib": "81db939768187c4bea86de229ba01d4b763f14b16d49c726ea97fcd666824aa7",
+    "models\\segmentation\\sensitivity\\exclude_known_candidate_fixed_k03.joblib": "b0bab61e6f1eff518101b62eb7fc8fcc05c42b0a0cc494b6cb50e1e886de5654",
+    "models\\segmentation\\sensitivity\\exclude_known_candidate_fixed_k08.joblib": "80477e39c3db73cf338af006cdbc31b828c02a7012b1d8fc4bdaeda209c290a8",
+    "models\\segmentation\\sensitivity\\exclude_known_candidate_refit_k02.joblib": "6c0933a1b4758bbbfb297ed0ca7e704be0e19acf59005d8d3cfca4dc696c6859",
+    "models\\segmentation\\sensitivity\\exclude_known_candidate_refit_k03.joblib": "959ecea24371a4c01e1d4c2702970c45c6af12dd0b2ea3b4c6ba44c649796bea",
+    "models\\segmentation\\sensitivity\\exclude_known_candidate_refit_k08.joblib": "980a0aa3f91d9e287e33db7d677712f63e2aa6011aab7c21235d0a78b49d728d"
+  },
+  "pca_model_sha256": {
+    "models\\segmentation\\pca_display_only.joblib": "68509ac2be4af5cb83bb14b17a6d05185eb42baf0634f43bd9ce3032520ae7c9"
+  },
+  "sensitivity_config": {
+    "seed": 42,
+    "n_init": 20,
+    "p99_monetary_gbp": 19473.945800000063,
+    "exclude_condition": "M > full-population P99; or known cancellation candidate flag",
+    "outlier_scaler_modes": [
+      "fixed",
+      "refit"
+    ],
+    "shared_customer_ari": true,
+    "full_space_metrics_cross_preprocessing_comparable": false
+  },
+  "pca_config": {
+    "fit_population": 4334,
+    "input_dimensions": 3,
+    "components_fit": 3,
+    "display_dimensions": 2,
+    "fit_kmeans_in_pca": false
+  },
+  "baseline_config": {
+    "score_levels": 3,
+    "rule_groups": 5,
+    "ground_truth": false,
+    "nmi_average_method": "arithmetic"
+  },
+  "final_model_exported": true,
+  "decision_authority": "user",
+  "decision_date_local": "2026-12-08",
+  "selected_preprocessing": "raw R + log1p F/M + StandardScaler",
+  "final_model_sha256": {
+    "models\\segmentation\\rfm_kmeans_final.joblib": "fac1a83bedd27fcb1b54815caec00d83458f44f16f9b59b3e919fd5a7956573c"
+  },
+  "final_customer_output_sha256": {
+    "data\\processed\\customer_segments.csv": "d8466759f1c52d0cd5dfa0397e581a989cd1e62abe3aa7943eb5cf58b178f75e"
+  },
+  "business_names_assigned": true,
+  "actions_approved": true,
+  "actions_executed": false,
+  "business_definition_sha256": {
+    "reports/segmentation/segment_definitions.json": "b73b39a08b0ed823920f43d712fb49650c75ffa485b633f9addd4fc85120c29d"
+  }
+}

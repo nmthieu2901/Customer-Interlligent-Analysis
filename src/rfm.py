@@ -30,10 +30,15 @@ def build_rfm(lines, snapshot_date='2011-12-10'):
     required = {'CustomerID', 'InvoiceNo', 'invoice_date', 'line_amount'}
     if not required.issubset(lines.columns):
         raise ValueError('Missing RFM input columns')
+    if lines.empty or pd.isna(snapshot):
+        raise ValueError('RFM requires nonempty input and a valid snapshot')
     if lines.CustomerID.isna().any() or lines.InvoiceNo.isna().any():
         raise ValueError('RFM requires identified customers and valid invoices')
-    if lines.invoice_date.isna().any() or not lines.line_amount.gt(0).all():
+    if (lines.invoice_date.isna().any() or not lines.line_amount.gt(0).all()
+            or not np.isfinite(lines.line_amount).all()):
         raise ValueError('Missing dates or nonpositive purchase values')
+    if lines.groupby('InvoiceNo').invoice_date.nunique().gt(1).any():
+        raise ValueError('Invoice representative date is inconsistent across lines')
     if snapshot <= lines.invoice_date.max().normalize():
         raise ValueError('Snapshot must follow the last observed purchase date')
     if lines.groupby('InvoiceNo').CustomerID.nunique().gt(1).any():
@@ -71,8 +76,7 @@ def score_rfm(rfm, levels=3):
     scored['rfm_code'] = scored[['R_score', 'F_score', 'M_score']].astype(str).agg(''.join, axis=1)
     scored['score_sum'] = scored[['R_score', 'F_score', 'M_score']].sum(axis=1)
     # Approved descriptive rules, evaluated in this priority order.
-    high = int(np.ceil(.8 * levels))
-    low = int(np.floor(.4 * levels))
+    high, low = 3, 1
     scored['baseline_group'] = np.select([
         scored.R_score.ge(high) & scored.frequency_orders.eq(1),
         scored.R_score.ge(high) & scored.F_score.ge(high),

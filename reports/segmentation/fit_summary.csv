@@ -1,0 +1,8 @@
+﻿k,customers,observed_clusters,n_iter_best_run,inertia_wcss,model_file
+2,4334,2,11,6868.849624170268,models\segmentation\kmeans_k02.joblib
+3,4334,3,7,4298.539885609308,models\segmentation\kmeans_k03.joblib
+4,4334,4,9,3241.646713179918,models\segmentation\kmeans_k04.joblib
+5,4334,5,14,2757.8715821433143,models\segmentation\kmeans_k05.joblib
+6,4334,6,11,2395.1220762578496,models\segmentation\kmeans_k06.joblib
+7,4334,7,33,2163.666876739322,models\segmentation\kmeans_k07.joblib
+8,4334,8,21,1958.5298007681288,models\segmentation\kmeans_k08.joblib

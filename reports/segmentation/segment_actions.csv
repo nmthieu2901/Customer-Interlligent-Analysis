@@ -1,0 +1,10 @@
+﻿cluster_id,segment_name,action_order,proposed_action,status,data_dependency
+0,Nhóm khách hàng thỉnh thoảng mua hàng,1,"Dựa vào sản phẩm đã mua, gợi ý các sản phẩm liên quan.",approved_proposal_not_executed,
+0,Nhóm khách hàng thỉnh thoảng mua hàng,2,Tính ngày hết hạn sản phẩm đã mua để đề xuất mua lại.,approved_proposal_not_executed,Cần dữ liệu hạn dùng sản phẩm/lô và mốc tính hạn tương ứng để xác định ngày hết hạn; hoặc chu kỳ sử dụng để ước tính ngày mua lại. Không suy ra hạn dùng thực tế chỉ từ ngày mua.
+0,Nhóm khách hàng thỉnh thoảng mua hàng,3,Quảng cáo thêm các sản phẩm mới tới nhóm khách hàng này.,approved_proposal_not_executed,
+1,Nhóm khách hàng lâu chưa quay lại,1,Đưa ra các chiến dịch quảng bá sản phẩm.,approved_proposal_not_executed,
+1,Nhóm khách hàng lâu chưa quay lại,2,Đưa ra các offer ưu đãi dành cho khách hàng quay lại sau lâu ngày.,approved_proposal_not_executed,
+1,Nhóm khách hàng lâu chưa quay lại,3,Khảo sát lý do ngừng mua để cải thiện chất lượng.,approved_proposal_not_executed,
+2,Khách có nhu cầu mua hàng thường xuyên và giá trị cao,1,Đưa ra các voucher giảm giá theo giá trị đơn hàng.,approved_proposal_not_executed,
+2,Khách có nhu cầu mua hàng thường xuyên và giá trị cao,2,Chăm sóc ưu tiên.,approved_proposal_not_executed,
+2,Khách có nhu cầu mua hàng thường xuyên và giá trị cao,3,Đưa ra các chương trình ưu đãi.,approved_proposal_not_executed,

@@ -1,0 +1,26 @@
+{
+  "k_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "init": "k-means++",
+  "algorithm": "lloyd",
+  "random_state": 42,
+  "n_init": 20,
+  "max_iter": 300,
+  "tol": 0.0001,
+  "silhouette_metric": "euclidean",
+  "silhouette_population": "all 4334 customers",
+  "evaluation_space": [
+    "recency_z",
+    "log1p_frequency_z",
+    "log1p_monetary_z"
+  ],
+  "review_small_cluster_pct": 5.0,
+  "compute_threads": 1
+}

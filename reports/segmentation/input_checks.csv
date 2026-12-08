@@ -1,0 +1,5 @@
+﻿check,observed,definition
+Customer population and row alignment,4334.0,"Unique IDs, same ordered index"
+Transformed dimensions,3.0,"recency_z, log1p_frequency_z, log1p_monetary_z"
+Valid invoice total,18457.0,Matches Module 2
+Gross purchase value GBP,8833623.963,Matches Module 2; not net revenue
