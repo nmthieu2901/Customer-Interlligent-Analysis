@@ -1,0 +1,9 @@
+﻿scenario,label,family,customers,excluded_customers,excluded_customer_pct,excluded_purchase_value_gbp,excluded_purchase_value_pct,p99_monetary_gbp
+main,"Main: log F/M, Standard",reference,4334,0,0.0,0.0,0.0,19473.945800000063
+raw_standard,"Raw RFM, Standard",preprocessing,4334,0,0.0,0.0,0.0,19473.945800000063
+log_all_standard,"Log RFM, Standard",preprocessing,4334,0,0.0,0.0,0.0,19473.945800000063
+log_fm_robust,"Log F/M, Robust",preprocessing,4334,0,0.0,0.0,0.0,19473.945800000063
+exclude_p99_fixed,exclude_p99 / fixed scaler,outlier_fixed_scaler,4290,44,1.015228426395939,2841031.37,32.161561120325906,19473.945800000063
+exclude_p99_refit,exclude_p99 / refit scaler,outlier_refit_scaler,4290,44,1.015228426395939,2841031.37,32.161561120325906,19473.945800000063
+exclude_known_candidate_fixed,exclude_known_candidate / fixed scaler,outlier_fixed_scaler,4333,1,0.023073373327180433,168472.5,1.9071731002548225,19473.945800000063
+exclude_known_candidate_refit,exclude_known_candidate / refit scaler,outlier_refit_scaler,4333,1,0.023073373327180433,168472.5,1.9071731002548225,19473.945800000063

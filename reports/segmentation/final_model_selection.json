@@ -1,0 +1,75 @@
+{
+  "status": "approved_by_user",
+  "decision_date_local": "2026-12-08",
+  "timezone": "Asia/Saigon",
+  "selected_k": 3,
+  "reference_seed": 42,
+  "n_init": 20,
+  "preprocessing": "raw R + log1p F/M + StandardScaler",
+  "snapshot_date": "2011-12-10",
+  "customers": 4334,
+  "outlier_policy": "retain all customers with review flags",
+  "monetary_definition": "gross valid purchases GBP including shipping/vouchers; not net revenue",
+  "evidence": {
+    "silhouette": 0.4153593785542746,
+    "davies_bouldin": 0.8259715816721096,
+    "pairwise_seed_ari_min": 1.0,
+    "exclude_p99_refit_ari": 0.933642337102882
+  },
+  "other_k_roles": [
+    {
+      "k": 2,
+      "role": "broad_analysis",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 3,
+      "role": "primary_segmentation",
+      "selected_as_primary": true,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 4,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 5,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 6,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 7,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 8,
+      "role": "detailed_analysis",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    }
+  ],
+  "business_names_assigned": true,
+  "customer_segments": "data/processed/customer_segments.csv",
+  "model_bundle": "models/segmentation/rfm_kmeans_final.joblib",
+  "actions_approved": true,
+  "actions_executed": false,
+  "segment_name_mapping": {
+    "0": "Nhóm khách hàng thỉnh thoảng mua hàng",
+    "1": "Nhóm khách hàng lâu chưa quay lại",
+    "2": "Khách có nhu cầu mua hàng thường xuyên và giá trị cao"
+  },
+  "segment_definitions": "reports/segmentation/segment_definitions.json",
+  "segment_actions": "reports/segmentation/segment_actions.csv"
+}

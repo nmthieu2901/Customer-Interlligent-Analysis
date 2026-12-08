@@ -1,0 +1,61 @@
+{
+  "candidate_ks": [
+    2,
+    3,
+    8
+  ],
+  "seeds": [
+    7,
+    21,
+    42,
+    84,
+    123
+  ],
+  "reference_seed": 42,
+  "n_init": 20,
+  "final_k": 3,
+  "other_k_roles": [
+    {
+      "k": 2,
+      "role": "broad_analysis",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 3,
+      "role": "primary_segmentation",
+      "selected_as_primary": true,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 4,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 5,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 6,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 7,
+      "role": "experimental_reference",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    },
+    {
+      "k": 8,
+      "role": "detailed_analysis",
+      "selected_as_primary": false,
+      "hierarchical_relationship_assumed": false
+    }
+  ]
+}

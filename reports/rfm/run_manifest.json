@@ -12,7 +12,7 @@
     "reports\\data_cleaning\\scope_summary.csv": "67d961c0ba17e7c6f2fc5b868d95b07296358de0c1e4c71beb040b950f2e3f83",
     "reports\\data_cleaning\\cleaning_manifest.json": "375081e19426102dd89770aecf59c3d66f9231b6a5ae07b80b1765ea4e2dcce0"
   },
-  "source_code_sha256": "a981a2ddfcae8938d119ef2900aeb8f9bb82e124ac1a1415c108cd7c4693a53b",
+  "source_code_sha256": "27e7bc4f008370e91892a822513a105b804666cd534a22751347707758eb9c1c",
   "approved": [
     "snapshot",
     "RFM definitions",
@@ -48,5 +48,19 @@
   "clustering_started": false,
   "checks_passed": true,
   "python": "3.14.5",
-  "pandas": "3.1.2"
+  "pandas": "3.1.2",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0"
+  },
+  "outputs": {
+    "rfm": "data/processed/customer_rfm.csv",
+    "baseline": "data/processed/customer_rfm_baseline.csv",
+    "features": "data/processed/customer_rfm_features.csv",
+    "pipeline": "models/rfm_feature_pipeline.joblib"
+  }
 }

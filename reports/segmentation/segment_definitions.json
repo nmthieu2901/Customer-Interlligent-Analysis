@@ -1,0 +1,36 @@
+{
+  "status": "approved_by_user",
+  "approved_date_local": "2026-12-08",
+  "model_k": 3,
+  "action_status": "approved_proposals_not_executed",
+  "segments": [
+    {
+      "cluster_id": 0,
+      "segment_name": "Nhóm khách hàng thỉnh thoảng mua hàng",
+      "actions": [
+        "Dựa vào sản phẩm đã mua, gợi ý các sản phẩm liên quan.",
+        "Tính ngày hết hạn sản phẩm đã mua để đề xuất mua lại.",
+        "Quảng cáo thêm các sản phẩm mới tới nhóm khách hàng này."
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "segment_name": "Nhóm khách hàng lâu chưa quay lại",
+      "actions": [
+        "Đưa ra các chiến dịch quảng bá sản phẩm.",
+        "Đưa ra các offer ưu đãi dành cho khách hàng quay lại sau lâu ngày.",
+        "Khảo sát lý do ngừng mua để cải thiện chất lượng."
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "segment_name": "Khách có nhu cầu mua hàng thường xuyên và giá trị cao",
+      "actions": [
+        "Đưa ra các voucher giảm giá theo giá trị đơn hàng.",
+        "Chăm sóc ưu tiên.",
+        "Đưa ra các chương trình ưu đãi."
+      ]
+    }
+  ],
+  "repurchase_reminder_dependency": "Cần dữ liệu hạn dùng sản phẩm/lô và mốc tính hạn tương ứng để xác định ngày hết hạn; hoặc chu kỳ sử dụng để ước tính ngày mua lại. Không suy ra hạn dùng thực tế chỉ từ ngày mua."
+}
